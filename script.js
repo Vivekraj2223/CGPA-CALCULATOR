@@ -34,7 +34,7 @@ totalSemesters.addEventListener("change", function () {
         input.className = "sgpa";
 
         input.placeholder =
-            `Semester ${i} SGPA (Leave blank if not completed)`;
+            `Semester ${i} SGPA`;
 
         semesterInputs.appendChild(input);
     }
