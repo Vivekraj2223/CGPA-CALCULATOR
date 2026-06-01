@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>CGPA Calculator</h1>
+
+    <label>Select Total Semesters</label>
+
+    <select id="totalSemesters">
+        <option value="">Select Semesters</option>
+    </select>
+
+    <div id="semesterInputs"></div>
+
+    <button onclick="calculateCGPA()">
+        Calculate CGPA
+    </button>
+
+    <h2 id="cgpaResult"></h2>
+
+    <hr>
+
+    <h2>🎯 Target CGPA Planner</h2><br>
+
+    <input
+    type="number"
+    id="targetCGPA"
+    step="0.01"
+    placeholder="Enter Target CGPA">
+
+<input
+    type="number"
+    id="remainingSemesters"
+    placeholder="Remaining Semesters">
+
+    <button onclick="calculateRequiredSGPA()">
+        Calculate Required SGPA
+    </button>
+
+    <h3 id="requiredResult"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
